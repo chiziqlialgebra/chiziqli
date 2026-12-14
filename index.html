@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oliy Matematika Akademiyasi</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>if (window.tailwind) tailwind.config = { darkMode: 'class' };</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="antialiased">
+<div id="overlay" class="overlay"></div>
+
+<aside id="sidebar" class="sidebar">
+  <a href="#/topics" class="brand"><span class="logo">∑</span><span><b>Matematika</b><small>Akademiyasi</small></span></a>
+  <nav aria-label="Asosiy bo‘limlar">
+    <a href="#/topics" data-nav="topics"><span>📚</span><div>Mavzular<small>24 ta dars va chizmalar</small></div></a>
+    <a href="#/lab" data-nav="lab"><span>📈</span><div>Grafik va Chizmalar<small>Laboratoriyasi</small></div></a>
+    <a href="#/solver/1" data-nav="solver"><span>🧮</span><div>Misol Yechuvchi<small>Smart Solver</small></div></a>
+    <a href="#/formulas" data-nav="formulas"><span>📐</span><div>Formulalar tizimi<small>Katalog va sevimlilar</small></div></a>
+    <a href="#/kahoot" data-nav="kahoot"><span>🏆</span><div>Kahoot Arena<small>O‘yin va musobaqa</small></div></a>
+    <a href="#/exam" data-nav="exam"><span>📝</span><div>Kod bilan test<small>O‘qituvchi va talaba</small></div></a>
+  </nav>
+  <button type="button" id="resetProgress" class="reset">Progressni tozalash</button>
+</aside>
+
+<div class="shell">
+  <header class="topbar">
+    <button type="button" id="menuBtn" class="icon-btn menu-btn" aria-label="Menyu">☰</button>
+    <div class="search">
+      <input type="search" id="search" placeholder="Tezkor qidiruv: mavzu yoki formula..." autocomplete="off" aria-label="Tezkor qidiruv" aria-expanded="false" aria-controls="searchResults">
+      <div id="searchResults" class="search-results" hidden></div>
+    </div>
+    <div class="progress">
+      <span>O‘zlashtirish</span>
+      <div id="progressBar" class="progress-track" role="progressbar" aria-label="Umumiy o‘zlashtirish" aria-valuemin="0" aria-valuemax="100"><i id="progressFill"></i></div>
+      <b id="progressText">0%</b>
+    </div>
+    <button type="button" id="themeBtn" class="icon-btn">🌙</button>
+  </header>
+  <main id="view" class="view"><noscript>Sayt ishlashi uchun JavaScript yoqilgan bo‘lishi kerak.</noscript></main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="https://cdn.plot.ly/plotly-gl3d-2.35.2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/nerdamer@1.1.13/all.min.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/plot.js"></script>
+<script src="js/topics-algebra-geometry.js"></script>
+<script src="js/topics-calculus.js"></script>
+<script src="js/visuals.js"></script>
+<script src="js/lab-solver.js"></script>
+<script src="js/kahoot.js"></script>
+<script src="js/exam.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
